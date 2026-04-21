@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Product Management System</h1>
+
+  <div class="form">
+    <input id="title" placeholder="Product Name">
+    <input id="price" type="number" placeholder="Price">
+    <input id="category" placeholder="Category">
+    <input id="desc" placeholder="Description">
+
+    <button id="submitBtn" onclick="addProduct()">Add Product</button>
+  </div>
+
+  <input id="search" placeholder="Search..." onkeyup="searchProduct(this.value)">
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Title</th>
+        <th>Price</th>
+        <th>Category</th>
+        <th>Description</th>
+        <th>Update</th>
+        <th>Delete</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
